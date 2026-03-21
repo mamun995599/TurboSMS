@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Turbo SMS</string>
+    <string name="server_status">Server Status</string>
+    <string name="port_label">HTTP Port</string>
+    <string name="port_hint">9000</string>
+    <string name="connected_devices">Connected Devices</string>
+    <string name="server_running">Server Running</string>
+    <string name="server_stopped">Server Stopped</string>
+    <string name="no_devices">No devices connected</string>
+    <string name="notification_channel_name">Turbo SMS Server</string>
+    <string name="notification_channel_desc">SMS Server notification channel</string>
+</resources>
